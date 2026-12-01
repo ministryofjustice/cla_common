@@ -17,7 +17,7 @@ BANK_HOLIDAYS_URL = "https://www.gov.uk/bank-holidays/england-and-wales.json"
 
 SLOT_INTERVAL_MINS = 30
 
-BOXING_DAY = datetime.date(year=2020, month=12, day=26)
+BOXING_DAY = datetime.date(year=2026, month=12, day=26)
 
 TIMEZONE_NAME = None
 
