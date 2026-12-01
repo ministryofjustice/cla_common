@@ -129,7 +129,7 @@ def on_bank_holiday(time):
     return day in bank_holidays()
 
 
-def is_boxing_day_2020(dt):
+def is_boxing_day_2026(dt):
     return dt.date() == BOXING_DAY
 
 
@@ -155,7 +155,7 @@ def too_late(time):
 
 
 def available(dt, ignore_time=False):
-    if not (in_the_past(dt) or on_sunday(dt) or on_bank_holiday(dt) or is_boxing_day_2020(dt)):
+    if not (in_the_past(dt) or on_sunday(dt) or on_bank_holiday(dt) or is_boxing_day_2026(dt)):
         return ignore_time or not ((before_9am(dt) or after_8pm(dt)) or (on_saturday(dt) and after_1230(dt)))
     return False
 
