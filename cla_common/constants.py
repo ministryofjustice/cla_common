@@ -555,6 +555,7 @@ OPERATOR_HOURS = {
     "2021-12-31": (datetime.time(9, 0), datetime.time(17, 00)),
     "2023-07-27": (None, None),
     "2023-07-28": (None, None),
+    "2026-12-26": (None, None),
 }
 
 # Represents a users financial eligibility status from check if you can get legal aid
