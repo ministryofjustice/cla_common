@@ -2,7 +2,7 @@ version: 2.1
 jobs:
   test:
     docker:
-      - image: circleci/python:2.7
+      - image: circleci/python:2.7@sha256:98b4aaa4e9b4f80bc3ba12a04888028fa154f172e93fb21ae1971677caf01553
     steps:
       - checkout
       - run:
@@ -31,7 +31,7 @@ jobs:
 
   python2_lint:
     docker:
-      - image: circleci/python:2.7
+      - image: circleci/python:2.7@sha256:98b4aaa4e9b4f80bc3ba12a04888028fa154f172e93fb21ae1971677caf01553
     steps:
       - checkout
       - run:
