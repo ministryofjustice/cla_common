@@ -23,7 +23,8 @@ on:
   workflow_dispatch:
   branch_protection_rule:
 
-permissions: {}
+permissions: 
+  contents: read
 
 env:
   environment: base
